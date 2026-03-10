@@ -1,0 +1,7 @@
+{
+  "prompt": "Programmatically generated using Python numpy/PIL. 4700 language points rendered as additive Gaussian light sources on black. Each dot encodes UNESCO vitality tier: extinct/critical = cold blue-grey (R62,G65,B92), severely endangered = dark red-brown, endangered = amber, vulnerable = warm gold, safe = bright gold, dominant world languages = white (peak brightness 1.8x). Dot radius scales with vitality (2-18px). Gaussian sigma = radius × 0.75-1.1. Pure additive compositing prevents dark halos. Reinhard tone-mapping: x/(x+0.5)×1.5. Radial vignette darkens edges. 20 dominant languages scattered randomly; all others uniformly distributed. No text, no axes, no chart elements.",
+  "model": "Python numpy 1.26 + PIL 12.1.1 (programmatic additive light rendering, no generative AI image model)",
+  "dataset_name": "UNESCO Atlas of the World's Languages in Danger",
+  "dataset_url": "https://en.unesco.org/languages-atlas/",
+  "insight": "Of roughly 7,000 languages alive today, over half are endangered or dying — a handful blaze while thousands flicker toward silence."
+}
